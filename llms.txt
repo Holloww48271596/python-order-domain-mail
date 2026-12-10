@@ -1,0 +1,19 @@
+# python-order-domain-mail
+
+> Typed Python order updates with sending-domain verification and receipts.
+
+## What this repository proves
+
+User outcome: A compact order-state workflow that sends receipts and shipping updates after checkout.
+Use case: ecommerce-order-email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient().send_email`
+
+Infrai capabilities used: email.send, email.domain.verify
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_order_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

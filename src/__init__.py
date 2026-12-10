@@ -1,0 +1,1 @@
+"""Order email example package."""
